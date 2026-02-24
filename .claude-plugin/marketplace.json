@@ -1,0 +1,22 @@
+{
+  "name": "ai-dev-env-marketplace",
+  "owner": {
+    "name": "Gilad Resisi"
+  },
+  "metadata": {
+    "description": "Claude Code skills and tools for software development workflows.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ai-dev-env",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/giladresisi/ai-dev-env.git"
+      },
+      "description": "Skills for planning, execution, code review, API research, git workflows, and more.",
+      "version": "1.0.0",
+      "strict": true
+    }
+  ]
+}
